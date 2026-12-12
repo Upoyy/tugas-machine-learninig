@@ -201,21 +201,7 @@ with col_right:
         st.write("Isi data streamer di sebelah kiri lalu klik **Prediksi Status Churn** untuk melihat hasil.")
 
 st.divider()
-st.subheader("3. Perbandingan 3 Algoritma (GridSearchCV)")
 
-df_metrics = pd.DataFrame(metrics_table)
-st.dataframe(df_metrics, use_container_width=True, hide_index=True)
-
-st.subheader("4. Visualisasi EDA & Evaluasi Model")
-g1, g2, g3 = st.columns(3)
-
-with g1:
-    if os.path.exists("static/eda_churn_dist.png"):
-        st.image("static/eda_churn_dist.png", caption="Distribusi Target Churn", use_container_width=True)
-
-with g2:
-    if os.path.exists("static/roc_comparison.png"):
-        st.image("static/roc_comparison.png", caption="ROC Curve (LogReg, RF, SVM)", use_container_width=True)
 
 with g3:
     if os.path.exists("static/best_confusion_matrix.png"):
