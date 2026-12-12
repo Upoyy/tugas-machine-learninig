@@ -107,8 +107,6 @@ best_model_name = artifact["model_name"]
 feature_cols = artifact["feature_cols"]
 metrics_table = artifact["metrics_table"]
 
-st.info(f"Model Terbaik Terpilih (berdasarkan tuning GridSearchCV & evaluasi): **{best_model_name}**")
-
 col_left, col_right = st.columns([1, 1.15], gap="large")
 
 with col_left:
