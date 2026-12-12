@@ -197,5 +197,3 @@ with col_right:
         st.progress(min(max(churn_prob / 100.0, 0.0), 1.0), text=f"Tingkat Risiko Churn: {churn_prob:.2f}%")
     else:
         st.write("Isi data streamer di sebelah kiri lalu klik **Prediksi Status Churn** untuk melihat hasil.")
-
-st.divider()
