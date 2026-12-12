@@ -201,8 +201,3 @@ with col_right:
         st.write("Isi data streamer di sebelah kiri lalu klik **Prediksi Status Churn** untuk melihat hasil.")
 
 st.divider()
-
-
-with g3:
-    if os.path.exists("static/best_confusion_matrix.png"):
-        st.image("static/best_confusion_matrix.png", caption=f"Confusion Matrix ({best_model_name})", use_container_width=True)
